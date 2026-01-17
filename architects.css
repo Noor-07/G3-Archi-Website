@@ -11,6 +11,20 @@
 .display-flex {
   display: flex;
 }
+/* dark 02 */
+.text-gray {
+  color: #424242;
+}
+/* dark 03 */
+.text-light-gray {
+  color: #727272;
+}
+.text-primary {
+  color: #ff900e;
+}
+.bg-light {
+  background-color: rgba(255, 144, 14, 0.1);
+}
 .btn-primary {
   background-color: #ff900e;
   color: #ffffff;
@@ -20,6 +34,19 @@
   border: none;
   border-radius: 8px;
 }
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+main > section {
+  margin-top: 130px;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
 /* Header Style */
 
 /* Navbar Related Style */
@@ -39,17 +66,7 @@
   text-decoration: none;
   font-weight: 500;
 }
-/* dark 02 */
-.text-gray {
-  color: #424242;
-}
-/* dark 03 */
-.text-light-gray {
-  color: #727272;
-}
-.bg-light {
-  background-color: rgba(255, 144, 14, 0.1);
-}
+
 .navbar,
 .banner {
   max-width: 1440px;
@@ -73,11 +90,70 @@
 .banner-image {
   width: 100%;
 }
+
+/* Team Section */
+.teams {
+  align-items: center;
+}
+.team-img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.our-features {
+  margin-left: 75px;
+  max-width: 530px;
+}
+
+#quick-list {
+  font-weight: 500;
+}
+/* Facts Style */
+
+.facts-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* gap: 124px; */
+}
+.facts-container .fact-card {
+  border: 1px solid #ff900e;
+  height: 240px;
+  width: 240px;
+  border-radius: 8px;
+  padding: 40px 60px 35px 35px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.fact-number {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+.fact-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+.fact-description {
+  max-width: 540px;
+  margin-bottom: 100px;
+}
+
 /* responsive media query */
 
 @media screen and (max-width: 576px) {
   .navbar,
-  .nav-link {
+  .nav-links,
+  .teams {
     flex-direction: column;
+  }
+  .team-img-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .our-features {
+    margin-left: 20px;
   }
 }
